@@ -1,0 +1,1 @@
+A series of scripts to control a Yamaha LS9 mixing desk. Control fader levels, channel on/offs, and custom fader layer assign.
